@@ -26,7 +26,10 @@ export async function setupVite(app: Express, server: Server) {
   const serverOptions = {
     middlewareMode: true,
     hmr: { server },
-    allowedHosts: true,
+    allowedHosts: true as const,
+    watch: {
+      ignored: ["**/public/models/**", "**/public/audio/**"],
+    },
   };
 
   const vite = await createViteServer({
@@ -43,6 +46,7 @@ export async function setupVite(app: Express, server: Server) {
     appType: "custom",
   });
 
+  app.use(express.static(path.resolve(__dirname, "..", "client", "public")));
   app.use(vite.middlewares);
   app.use("*", async (req, res, next) => {
     const url = req.originalUrl;
