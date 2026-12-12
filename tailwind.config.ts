@@ -6,6 +6,10 @@ export default {
   theme: {
     extend: {
       fontFamily: {
+        display: ["Syne", "sans-serif"],
+        serif: ["Cormorant Garamond", "Georgia", "serif"],
+        sans: ["Outfit", "sans-serif"],
+        mono: ["JetBrains Mono", "monospace"],
         inter: ["Inter", "sans-serif"],
         merriweather: ["Merriweather", "serif"],
         poppins: ["Poppins", "sans-serif"],
