@@ -38,7 +38,7 @@ export const education = [
     period: "September 2023 - May 2027 (Expected)",
     details: [
       "GPA: 8.25/10.00",
-      "Relevant Coursework: Data Structures and Algorithms (Java), MERN Stack Development",
+      "Relevant Coursework: Data Structures and Algorithms, MERN Stack Development",
       "Actively participating in coding competitions and hackathons",
     ],
   },

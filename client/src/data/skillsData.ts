@@ -8,12 +8,12 @@ export interface Skill {
 
 export const skills: Skill[] = [
   // Programming Languages
-  { name: "Java", icon: "java", color: "#007396", category: "Programming Languages", iconType: "devicon" },
   { name: "JavaScript", icon: "javascript", color: "#F7DF1E", category: "Programming Languages", iconType: "devicon" },
   { name: "HTML5", icon: "html5", color: "#E34F26", category: "Programming Languages", iconType: "devicon" },
   { name: "CSS3", icon: "css3", color: "#1572B6", category: "Programming Languages", iconType: "devicon" },
 
   // Web Technologies
+  { name: "Next.js", icon: "nextjs", color: "#000000", category: "Web Technologies", iconType: "devicon" },
   { name: "React", icon: "react", color: "#61DAFB", category: "Web Technologies", iconType: "devicon" },
   { name: "Node.js", icon: "nodejs", color: "#339933", category: "Web Technologies", iconType: "devicon" },
   { name: "Express.js", icon: "express", color: "#000000", category: "Web Technologies", iconType: "devicon" },
@@ -52,6 +52,9 @@ export const skills: Skill[] = [
   { name: "REST APIs", icon: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="%232563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="12" y1="4" x2="12" y2="20"/></svg>', color: "#2563EB", category: "AI / LLM Engineering", iconType: "url" },
 
   // Distributed Systems
+  { name: "Microservices", icon: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="%23d9302a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M5 9v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"/><line x1="12" y1="14" x2="12" y2="15"/></svg>', color: "#d9302a", category: "Distributed Systems", iconType: "url" },
+  { name: "Monorepo", icon: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="%23b98b45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-6l-2-2H5a2 2 0 0 0-2 2z"/><path d="M8 13h8M12 10v6"/></svg>', color: "#b98b45", category: "Distributed Systems", iconType: "url" },
+  { name: "Saga Pattern", icon: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="%232563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l3-6 4 12 3-6h2"/><circle cx="4" cy="12" r="1.5" fill="%232563EB"/><circle cx="20" cy="12" r="1.5" fill="%232563EB"/></svg>', color: "#2563EB", category: "Distributed Systems", iconType: "url" },
   { name: "Consistent Hashing", icon: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="%232563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="4" r="2" fill="%232563EB"/><circle cx="20" cy="12" r="2" fill="%232563EB"/><circle cx="12" cy="20" r="2" fill="%232563EB"/><circle cx="4" cy="12" r="2" fill="%232563EB"/></svg>', color: "#2563EB", category: "Distributed Systems", iconType: "url" },
   { name: "Distributed Caching", icon: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="%232563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>', color: "#2563EB", category: "Distributed Systems", iconType: "url" },
   { name: "Cache Replication", icon: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="%232563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="8" height="6" rx="1"/><rect x="14" y="4" width="8" height="6" rx="1"/><rect x="8" y="14" width="8" height="6" rx="1"/><path d="M6 10v2a2 2 0 0 0 2 2h0M18 10v2a2 2 0 0 1-2 2h0"/></svg>', color: "#2563EB", category: "Distributed Systems", iconType: "url" },
